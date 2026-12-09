@@ -30,3 +30,7 @@ Worked through three fictional identity alerts: unusual geographic activity, pos
 The biggest lesson from this lab was not to rely on one indicator by itself. An email can pass SPF, DKIM, and DMARC and still be suspicious, and an unusual sign-in does not automatically prove account compromise. I need to correlate authentication results, user context, device/IP information, related activity, and the actions that followed.
 
 > Real email samples were reviewed in my own mailbox. Public notes are sanitized. Microsoft 365 identity and BEC scenarios are simulated.
+
+## Investigation methodology
+
+For each case, document the initial signal, evidence sources, alternative explanations, assessment and recommended next action. Email authentication establishes domain-related properties rather than message intent. Identity investigations require correlation with successful sign-ins, MFA outcomes and account changes. The public case notes distinguish simulated evidence from sanitized mailbox observations.
